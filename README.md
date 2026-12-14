@@ -1,9 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Salahudin Kholik Prasetyono 👋
 
-Perkenalkan nama saya **Salahudin Kholik Prasetyono**.<br>
+**Fullstack Developer** with **1+ year of experience** designing, building, and maintaining end-to-end web applications across both frontend and backend.
 
-Saya seorang **Junior Fullstack Web Developer** dan merupakan mahasiswa aktif di [Universitas Bina Sarana Informatika](http://www.bsi.ac.id/).<br>
+## About Me
+- 💻 **Role:** Fullstack Web Developer (Frontend & Backend)
+- 🎓 **Education:** Active student at [Universitas Bina Sarana Informatika](http://www.bsi.ac.id/)
+- 📜 **Certification:** [Fullstack Web Development Internship — PT Winnicode Garuda Teknologi](https://winnicode.com/sertifikat/WINNI-MG-2024-6930CAEC)
 
-Saya bertanggung jawab pada pembuatan aplikasi dalam bentuk web dari segi frontend dan backend dengan dibekali [sertifikat internship fullstack web development PT Winnicode Garuda Teknologi](https://winnicode.com/sertifikat/WINNI-MG-2024-6930CAEC).<br>
+## What I Do
+- Build responsive, user-focused web interfaces on the frontend.
+- Design and implement reliable APIs, server-side logic, and database integrations on the backend.
+- Deliver maintainable, production-ready web solutions from concept to deployment.
 
-Jika kamu tertarik untuk berkenalan denganku lebih dalam, silakan ikuti akun [Linkedin](https://www.linkedin.com/in/salahudin-kholik-prasetyono/)ku ya.
+## Connect With Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/salahudin-kholik-prasetyono/)
